@@ -8,6 +8,7 @@ import {
   PhoneIcon,
   WebsiteIcon,
   WhatsAppIcon,
+  XIcon,
 } from '@/components/icons'
 import type { ContactType } from '@/data/types'
 import { AnimatePresence, motion } from 'framer-motion'
@@ -16,6 +17,7 @@ import { useCallback, useState } from 'react'
 const ICON_COMPONENTS: Record<ContactType, React.FC<React.SVGProps<SVGSVGElement>>> = {
   github: GitHubIcon,
   linkedin: LinkedInIcon,
+  x: XIcon,
   email: EmailIcon,
   phone: PhoneIcon,
   whatsapp: WhatsAppIcon,
@@ -34,7 +36,7 @@ export function ContactItem({ type, label, href }: ContactItemProps) {
   const IconComponent = ICON_COMPONENTS[type]
 
   const isCopyable = type === 'email'
-  const isExternal = type === 'github' || type === 'linkedin' || type === 'website' || type === 'phone' || type === 'whatsapp'
+  const isExternal = type === 'github' || type === 'linkedin' || type === 'x' || type === 'website' || type === 'phone' || type === 'whatsapp'
   const resolvedHref = isCopyable ? undefined : href
 
   const handleCopy = useCallback(() => {

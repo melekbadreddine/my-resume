@@ -46,6 +46,7 @@ export const resumeConfig: ResumeConfig = {
   contact: [
     { type: 'github', label: 'janedoe', href: 'https://github.com/janedoe' },
     { type: 'linkedin', label: 'Jane Doe', href: 'https://linkedin.com/in/janedoe' },
+    { type: 'x', label: '@janedoe', href: 'https://x.com/janedoe' },
     { type: 'email', label: 'jane@example.com' },
     { type: 'phone', label: '+33 6 12 34 56 78' },
     { type: 'location', label: 'Paris, France' },

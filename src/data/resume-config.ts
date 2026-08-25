@@ -38,6 +38,7 @@ export const resumeConfig: ResumeConfig = {
   contact: [
     { type: 'email', label: 'badreddine.malek@enis.tn' },
     { type: 'linkedin', label: 'melekbadreddine', href: 'https://linkedin.com/in/melekbadreddine' },
+    { type: 'x', label: '@melekbadreddine', href: 'https://x.com/melekbadreddine' },
     { type: 'github', label: 'melekbadreddine', href: 'https://github.com/melekbadreddine' },
     { type: 'phone', label: '(+216) 54 459 691', href: 'https://wa.me/21654459691' },
     { type: 'location', label: 'Sfax, Tunisia' },

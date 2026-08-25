@@ -92,6 +92,7 @@ function buildJsonLd(
   for (const c of contact) {
     if (c.type === 'github' && c.href) sameAs.push(c.href)
     if (c.type === 'linkedin' && c.href) sameAs.push(c.href)
+    if (c.type === 'x' && c.href) sameAs.push(c.href)
     if (c.type === 'website' && c.href) url = c.href
     if (c.type === 'email') email = c.label
   }

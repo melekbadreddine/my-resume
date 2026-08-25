@@ -6,7 +6,7 @@ export type LocalizedStringArray = Record<string, string[]>
 
 // ===== CONTACT =====
 
-export type ContactType = 'email' | 'phone' | 'location' | 'github' | 'linkedin' | 'website' | 'whatsapp'
+export type ContactType = 'email' | 'phone' | 'location' | 'github' | 'linkedin' | 'x' | 'website' | 'whatsapp'
 
 export interface ContactItem {
   type: ContactType
