@@ -7,21 +7,21 @@ export const resumeConfig: ResumeConfig = {
     photo: '/images/photo_Melek_BADREDDINE.png',
     photoBackEmoji: '☁️',
     title: {
-      en: 'Junior Computer Engineer',
-      fr: 'Ingénieur Informatique Junior',
+      en: 'Computer Engineer specializing in Cloud Native & DevOps/SRE',
+      fr: 'Ingénieur en Informatique spécialisé en Cloud Native & DevOps/SRE',
     },
     subtitle: {
-      en: 'Cloud & DevOps/SRE Specialist | AI/ML & Data Enthusiast',
-      fr: 'Spécialiste Cloud & DevOps/SRE | Passionné par l\'IA/ML et les Données',
+      en: 'Cloud Native & DevOps/SRE Specialist | CKA Certified',
+      fr: 'Spécialiste Cloud Native & DevOps/SRE | Certifié CKA',
     },
     location: 'Sfax, Tunisia',
   },
 
   // ===== SEO =====
   seo: {
-    title: 'Melek BADREDDINE — Junior Computer Engineer | Cloud & DevOps',
+    title: 'Melek BADREDDINE — Computer Engineer | Cloud Native & DevOps/SRE',
     description:
-      'Interactive resume of Melek BADREDDINE, Junior Computer Engineer specializing in Cloud & DevOps/SRE with AI/ML and Data expertise.',
+      'Interactive resume of Melek BADREDDINE, Computer Engineer specializing in Cloud Native, DevOps/SRE, automotive, and embedded systems.',
   },
 
   // ===== LANGUAGES =====
@@ -59,6 +59,20 @@ export const resumeConfig: ResumeConfig = {
         { name: { en: 'Arabic', fr: 'Arabe' }, level: { en: 'Native', fr: 'Natif' } },
         { name: { en: 'English', fr: 'Anglais' }, level: { en: 'B2', fr: 'B2' } },
         { name: { en: 'French', fr: 'Français' }, level: { en: 'B2', fr: 'B2' } },
+      ],
+    },
+    {
+      title: { en: 'Embedded Systems & Automotive', fr: 'Systèmes Embarqués & Automobile' },
+      type: 'badges',
+      items: [
+        { name: 'Embedded Linux' },
+        { name: 'CAN' },
+        { name: 'LIN' },
+        { name: 'FlexRay' },
+        { name: 'SOME/IP' },
+        { name: 'AUTOSAR' },
+        { name: 'ROS 2' },
+        { name: 'MATLAB/Simulink' },
       ],
     },
     {
@@ -183,6 +197,40 @@ export const resumeConfig: ResumeConfig = {
   // ===== PROFESSIONAL EXPERIENCES =====
   experiences: [
     {
+      id: 'freelance-projects',
+      company: { en: 'Freelance & Personal Projects', fr: 'Projets Freelance et Personnels' },
+      role: { en: 'Software Development, Cloud & DevOps', fr: 'Développement Logiciel, Cloud & DevOps' },
+      type: { en: 'Freelance & Personal Projects', fr: 'Projets Freelance et Personnels' },
+      period: { en: 'Jul. 2025 – Aug. 2026', fr: 'Juil. 2025 – Août 2026' },
+      description: {
+        en: 'Delivered a freelance business application and built personal cloud and Kubernetes projects.',
+        fr: 'Réalisation d’une application métier en freelance et développement de projets personnels cloud et Kubernetes.',
+      },
+      techs: ['NixOS', 'Nix', 'Home Manager', 'Kubernetes', 'Docker', 'Git', 'React', 'Tauri', 'Rust', 'SQLite'],
+      details: {
+        context: {
+          en: 'Freelance software development and ongoing personal infrastructure projects.',
+          fr: 'Développement logiciel en freelance et projets personnels d’infrastructure.',
+        },
+        tasks: {
+          en: [
+            'Delivered a freelance business application for a Shell service station',
+            'Built and maintained a personal NixOS homelab and a declarative development environment',
+            'Strengthened Kubernetes administration skills through hands-on labs',
+          ],
+          fr: [
+            'Réalisation d’une application métier en freelance pour une station-service Shell',
+            'Création et maintenance d’un homelab NixOS et d’un environnement de développement déclaratif',
+            'Renforcement des compétences d’administration Kubernetes par des travaux pratiques',
+          ],
+        },
+        env: {
+          en: 'NixOS, Nix, Home Manager, Kubernetes, Docker, Git, React, Tauri, Rust, SQLite',
+          fr: 'NixOS, Nix, Home Manager, Kubernetes, Docker, Git, React, Tauri, Rust, SQLite',
+        },
+      },
+    },
+    {
       id: 'qim-info',
       company: { en: 'Qim info', fr: 'Qim info' },
       role: { en: 'DevOps Engineer', fr: 'Ingénieur DevOps' },
@@ -212,8 +260,8 @@ export const resumeConfig: ResumeConfig = {
       isHighlighted: true,
       details: {
         context: {
-          en: 'Current internship at Qim info, contributing to enterprise-level DevOps and observability initiatives.',
-          fr: 'Stage actuel chez Qim info, contribuant aux initiatives DevOps et d\'observabilité au niveau entreprise.',
+          en: 'End-of-studies internship at Qim info focused on DevOps automation, observability, security, and performance testing.',
+          fr: 'Stage de fin d’études chez Qim info axé sur l’automatisation DevOps, l’observabilité, la sécurité et les tests de performance.',
         },
         tasks: {
           en: [
@@ -342,10 +390,51 @@ export const resumeConfig: ResumeConfig = {
         },
       },
     },
+    {
+      id: 'nehos',
+      company: { en: 'Agence Nehos', fr: 'Agence Nehos' },
+      role: { en: 'Frontend Developer', fr: 'Développeur Frontend' },
+      type: { en: 'Internship', fr: 'Stage' },
+      period: { en: 'Jun. 2023', fr: 'Juin 2023' },
+      description: {
+        en: 'Developed a responsive, user-friendly website for Nehos Groupe.',
+        fr: 'Développement d’un site web adaptatif et convivial pour Nehos Groupe.',
+      },
+      techs: ['HTML5', 'CSS3', 'Bootstrap', 'JavaScript'],
+      details: {
+        context: {
+          en: 'Frontend development internship at Agence Nehos.',
+          fr: 'Stage en développement frontend chez Agence Nehos.',
+        },
+        tasks: {
+          en: [
+            'Developed a responsive and user-friendly website for Nehos Groupe',
+            'Applied modern web design principles for cross-device compatibility',
+            'Improved UI/UX with layout frameworks and media query best practices',
+          ],
+          fr: [
+            'Développement d’un site web adaptatif et convivial pour Nehos Groupe',
+            'Application de principes de conception web modernes pour assurer la compatibilité multi-appareils',
+            'Amélioration de l’interface et de l’expérience utilisateur avec des frameworks de mise en page et des media queries',
+          ],
+        },
+        env: { en: 'HTML5, CSS3, Bootstrap, JavaScript', fr: 'HTML5, CSS3, Bootstrap, JavaScript' },
+      },
+    },
   ],
 
   // ===== PROJECTS =====
   projects: [
+    {
+      id: 'laboratory-microservices',
+      title: { en: 'Laboratory Management Microservices', fr: 'Microservices de Gestion de Laboratoire' },
+      description: {
+        en: 'Developed a distributed microservices architecture with service discovery and fault tolerance, plus an Angular dashboard for real-time management.',
+        fr: 'Développement d’une architecture distribuée de microservices avec découverte de services et tolérance aux pannes, accompagnée d’un tableau de bord Angular.',
+      },
+      techs: ['Spring Boot', 'Angular', 'Eureka', 'OAuth 2.0', 'JWT', 'PostgreSQL'],
+      github: 'https://github.com/melekbadreddine/laboratory-microservices',
+    },
     {
       id: 'capstone-devops',
       title: { en: 'Capstone DevOps Project', fr: 'Projet DevOps Capstone' },
@@ -381,6 +470,16 @@ export const resumeConfig: ResumeConfig = {
   // ===== EDUCATION =====
   education: [
     {
+      school: { en: "National School of Electronics and Telecommunications (ENET'Com)", fr: 'École Nationale d’Électronique et des Télécommunications (ENET’Com)' },
+      degree: { en: 'Professional Master’s Degree in Automotive and Aeronautical Engineering', fr: 'Master Professionnel en Ingénierie Automobile et Aéronautique' },
+      specialty: { en: 'Automotive Systems and AUTOSAR', fr: 'Systèmes Automobiles et AUTOSAR' },
+      period: 'Sep. 2026 – Present',
+      coursework: {
+        en: ['Automotive Systems and AUTOSAR', 'Aeronautical Architectures', 'Structural Dynamics', 'Agentic Software Engineering', 'Testing and Validation (ISTQB/DevOps)', 'Lean Six Sigma', 'Scrum'],
+        fr: ['Systèmes automobiles et AUTOSAR', 'Architectures aéronautiques', 'Dynamique des structures', 'Ingénierie logicielle agentique', 'Tests et validation (ISTQB/DevOps)', 'Lean Six Sigma', 'Scrum'],
+      },
+    },
+    {
       school: { en: 'National Engineering School of Sfax (ENIS)', fr: 'École Nationale d\'Ingénieurs de Sfax (ENIS)' },
       degree: { en: 'Computer Engineering Degree', fr: 'Diplôme d\'Ingénieur en Informatique' },
       specialty: {
@@ -412,6 +511,10 @@ export const resumeConfig: ResumeConfig = {
     {
       title: { en: 'Certifications', fr: 'Certifications' },
       certificationDetails: [
+        {
+          text: { en: 'Certified Kubernetes Administrator (CKA)', fr: 'Administrateur Kubernetes Certifié (CKA)' },
+          link: 'https://www.credly.com/badges/759d88af-cab6-4310-9acf-0c1915310cc5/public_url',
+        },
         {
           text: { en: 'AWS Cloud Quest: Cloud Practitioner', fr: 'AWS Cloud Quest: Cloud Practitioner' },
           link: 'https://www.credly.com/badges/7750709f-1ec8-44fd-a90b-cfa8089246ce',
